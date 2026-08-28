@@ -92,7 +92,6 @@ prebuilt/CatchTheMousev1.10.dll
 
 当前 `v1.0.0` 修复版：
 
-```text
 文件：CatchTheMousev1.10.dll
 SHA256：C2114F2941A2843FA5B6160484C41919D1C6BAF37FD8AF17DCCB0A442B8323B2
 
