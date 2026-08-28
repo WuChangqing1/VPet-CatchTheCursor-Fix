@@ -1,0 +1,44 @@
+name: Build Patcher
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Restore
+        run: dotnet restore src/VPetApiPatcher/VPetApiPatcher.csproj
+
+      - name: Build
+        run: dotnet build src/VPetApiPatcher/VPetApiPatcher.csproj -c Release --no-restore
+
+      - name: Publish
+        run: >
+          dotnet publish
+          src/VPetApiPatcher/VPetApiPatcher.csproj
+          -c Release
+          -r win-x64
+          --self-contained true
+          -p:PublishSingleFile=true
+          -p:PublishTrimmed=false
+          -o artifacts/VPetApiPatcher
+
+      - name: Upload patcher artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VPetApiPatcher-win-x64
+          path: artifacts/VPetApiPatcher/
