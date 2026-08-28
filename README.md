@@ -88,6 +88,14 @@ Patcher 不重新编译整个反编译后的 MOD，也不会重新编译 Harmony
 prebuilt/CatchTheMousev1.10.dll
 ```
 
+### 文件校验
+
+当前 `v1.0.0` 修复版：
+
+```text
+文件：CatchTheMousev1.10.dll
+SHA256：C2114F2941A2843FA5B6160484C41919D1C6BAF37FD8AF17DCCB0A442B8323B2
+
 ## 2. 完全退出 VPet
 
 关闭 VPet，并确认任务管理器中没有残留的 VPet 进程。

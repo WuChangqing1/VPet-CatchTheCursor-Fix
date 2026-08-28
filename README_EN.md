@@ -87,6 +87,14 @@ Download:
 ```text
 prebuilt/CatchTheMousev1.10.dll
 ```
+```markdown
+### File verification
+
+Current `v1.0.0` patched DLL:
+
+```text
+File: CatchTheMousev1.10.dll
+SHA256: C2114F2941A2843FA5B6160484C41919D1C6BAF37FD8AF17DCCB0A442B8323B2
 
 from this repository.
 
